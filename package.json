@@ -1,0 +1,22 @@
+{
+  "name": "tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FransysDikiy/conduit-ai-test-thesis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FransysDikiy/conduit-ai-test-thesis/issues"
+  },
+  "homepage": "https://github.com/FransysDikiy/conduit-ai-test-thesis#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.10"
+  }
+}
