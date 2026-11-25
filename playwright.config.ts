@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 
-export default defineConfig({
+export default defineConfig({globalSetup: './setup/global-setup.ts',
   fullyParallel: false,
   forbidOnly: true,
   retries: 0,
