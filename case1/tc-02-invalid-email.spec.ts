@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('TC-1 Sogn up with invalid email', async ({ page }) => {
+test('TC-2 Sign up with invalid email', async ({ page }) => {
   await page.goto('http://localhost:3000'); 
   const n = Math.random();
   const username = `TestInvalid_${n}`;
