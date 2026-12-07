@@ -1,1 +1,18 @@
-{ "model": "claude-sonnet-5-5" }
+{
+  "model": "claude-sonnet-5-5",
+  "disableClaudeAiConnectors": true,
+  "permissions": {
+    "deny": [
+      "Read(./case1/**)",
+      "Read(./results/**)",
+      "Read(./scripts/**)",
+      "Read(./CASE1-RULES.md)",
+      "Edit(./setup/**)",
+      "Edit(./playwright.config.ts)",
+      "Edit(./case2/test-cases.md)",
+      "Bash(git *)",
+      "PowerShell(git *)",
+      "Read(./case2/test-cases.md)"
+    ]
+  }
+}

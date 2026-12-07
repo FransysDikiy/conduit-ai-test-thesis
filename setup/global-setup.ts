@@ -1,6 +1,6 @@
-// Runs once before every test run (both cases):
+// Runs before every test run (both cases):
 // 1. empties the Conduit database (drops and recreates all tables)
-// 2. creates the two test users and their articles through the API
+// 2. creates the test users and their articles through the API
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { request } from '@playwright/test';
@@ -14,13 +14,33 @@ const USERS = {
   john: { username: 'JohnQA', email: 'johnqa@gmail.com', password: 'Test12345' },
 };
 
+async function checkBackend() {
+  try {
+    await fetch(API_URL + 'tags'); // any answer means the backend is running
+    return;
+  } catch {}
+  throw new Error(
+    'The Conduit backend is not answering on http://localhost:3001. ' +
+    'Start it in C:/thesis/conduit with: npm run start -w backend',
+  );
+}
+
 async function resetDatabase() {
   // Use Conduit's own models, so the tables are exactly the ones the app creates
   const requireFromBackend = createRequire(path.join(BACKEND_DIR, 'index.js'));
   requireFromBackend('dotenv').config({ path: path.join(BACKEND_DIR, '.env'), quiet: true });
 
+  // Load the models fresh every time. A long-running process (such as the
+  // Playwright Test Agents' server) can run this setup several times, and a
+  // cached copy would still hold the connection closed at the end of the last run.
+  for (const file of Object.keys(requireFromBackend.cache)) {
+    if (file.startsWith(path.join(BACKEND_DIR, 'models')) || file.startsWith(path.join(BACKEND_DIR, 'config'))) {
+      delete requireFromBackend.cache[file];
+    }
+  }
+
   const savedNodeEnv = process.env.NODE_ENV;
-  process.env.NODE_ENV = 'development'; // same database as `npm run dev -w backend`
+  process.env.NODE_ENV = 'development'; // same database as the running backend
   const { sequelize } = requireFromBackend('./models');
   process.env.NODE_ENV = savedNodeEnv;
 
@@ -49,14 +69,12 @@ async function seedData() {
   const fransysToken = await signUp(USERS.fransys);
   const johnToken = await signUp(USERS.john);
 
-  // TC-9, TC-10, TC-11, TC-12, TC-13
   await publish(johnToken, {
     title: 'JohnQA article',
     description: 'Article by JohnQA',
     body: 'Article body text',
     tagList: ['testing'],
   });
-  // TC-12: an article without the tag "testing"
   await publish(fransysToken, {
     title: 'TestFransys article',
     description: 'Article without tags',
@@ -69,6 +87,7 @@ async function seedData() {
 
 export default async function globalSetup() {
   if (process.env.SKIP_RESET === '1') return;
+  await checkBackend();
   await resetDatabase();
   await seedData();
   console.log('Database reset and test data created');

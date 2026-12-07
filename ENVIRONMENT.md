@@ -5,5 +5,5 @@
 - PostgreSQL:18.6
 - Playwright: 1.65.1
 - Conduit commit (base): 
-- Claude Code: (before Case 2)
-- Claude model: (before Case 2)
+- Claude Code: 2.1.335(recorded 03.12.2026)
+- Claude model: claude-sonnet-5-5(recorded 03.12.2026)
