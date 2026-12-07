@@ -14,6 +14,7 @@ test.describe('Test cases for Conduit', () => {
     const nav = page.getByRole('navigation');
     const main = page.getByRole('main');
     const titleInput = page.getByRole('textbox', { name: 'Article Title' });
+    const tags = main.getByRole('listitem');
     const qaTag = main.getByRole('listitem').filter({ hasText: /^\s*qa\s*$/ });
     const thesisTag = main.getByRole('listitem').filter({ hasText: /^\s*thesis\s*$/ });
 
@@ -42,6 +43,7 @@ test.describe('Test cases for Conduit', () => {
     });
 
     // 2. Click "Edit Article", change the title to the new title, click "Update Article"
+    const tagsBeforeEdit = await tags.allTextContents();
     await page.getByRole('link', { name: 'Edit Article' }).first().click();
     await expect(titleInput).toHaveValue(title);
     await titleInput.fill(newTitle);
@@ -51,8 +53,7 @@ test.describe('Test cases for Conduit', () => {
       await expect.soft(page.getByRole('heading', { name: newTitle, exact: true })).toBeVisible();
       await expect.soft(page).toHaveURL(new RegExp(`/#/article/${slug(newTitle)}$`));
       await expect.soft(main.getByText(body)).toBeVisible();
-      await expect.soft(qaTag).toBeVisible();
-      await expect.soft(thesisTag).toBeVisible();
+      await expect.soft(tags).toHaveText(tagsBeforeEdit);
     });
 
     await test.step('CP3 dialog appears; after accepting, home page opens; article is not listed in My Articles', async () => {
