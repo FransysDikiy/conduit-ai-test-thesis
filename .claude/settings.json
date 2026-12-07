@@ -3,11 +3,11 @@
   "disableClaudeAiConnectors": true,
   "permissions": {
     "deny": [
-      "Read(./case2/test-cases.md)",
       "Read(./case1/**)",
       "Read(./results/**)",
       "Read(./scripts/**)",
       "Read(./CASE1-RULES.md)",
+      "Read(./specs/**)",
       "Edit(./setup/**)",
       "Edit(./playwright.config.ts)",
       "Edit(./case2/test-cases.md)",
