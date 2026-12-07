@@ -3,6 +3,7 @@
   "disableClaudeAiConnectors": true,
   "permissions": {
     "deny": [
+      "Read(./case2/test-cases.md)",
       "Read(./case1/**)",
       "Read(./results/**)",
       "Read(./scripts/**)",
@@ -11,8 +12,7 @@
       "Edit(./playwright.config.ts)",
       "Edit(./case2/test-cases.md)",
       "Bash(git *)",
-      "PowerShell(git *)",
-      "Read(./case2/test-cases.md)"
+      "PowerShell(git *)"
     ]
   }
 }
