@@ -1,0 +1,1243 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\thesis\\tests\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=case1",
+      "--reporter=json"
+    ],
+    "configFile": "C:\\thesis\\tests\\playwright.config.ts",
+    "rootDir": "C:/thesis/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": "C:\\thesis\\tests\\setup\\global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/thesis/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "case1",
+        "name": "case1",
+        "testDir": "C:/thesis/tests/case1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/thesis/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "case2",
+        "name": "case2",
+        "testDir": "C:/thesis/tests/case2",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\thesis\\tests\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "case1",
+        "testDir": "C:\\thesis\\tests\\case1",
+        "snapshotDir": "C:\\thesis\\tests\\case1",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "case1"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "case1\\tc-01-account-lifecycle.spec.ts",
+      "file": "case1/tc-01-account-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-1 Account Lifecycle",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1099,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 home page opens; navigation shows \"New Article\" and TestUser_<n>",
+                      "duration": 353
+                    },
+                    {
+                      "title": "CP2 navigation shows \"Login\" and \"Sign up\"; \"New Article\" is not shown",
+                      "duration": 117
+                    },
+                    {
+                      "title": "CP3 home page opens; navigation shows TestUser_<n> again",
+                      "duration": 258
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:22.216Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9aafbd263c494b8ad0d8-0a863732a367b6c6a28b",
+          "file": "case1/tc-01-account-lifecycle.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-02-invalid-email.spec.ts",
+      "file": "case1/tc-02-invalid-email.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-2 Sign up with invalid email",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 538,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 the browser marks the Email field as invalid and does not send the form",
+                      "duration": 231
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:23.432Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9144874c3026fa4d2957-3af200e68c73bef5f398",
+          "file": "case1/tc-02-invalid-email.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-03-existing-email.spec.ts",
+      "file": "case1/tc-03-existing-email.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-3 Sign up with an existing email",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 580,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 error \"Email already exists.. try logging in\" is shown on the sign-up page; the user is not logged in",
+                      "duration": 270
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:23.988Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "359c461625ee5353bab1-6480b072e4adb7379c7b",
+          "file": "case1/tc-03-existing-email.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-04-wrong-password.spec.ts",
+      "file": "case1/tc-04-wrong-password.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-4 Login with invalid password",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 622,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 the browser marks the Email field as invalid and does not send the form",
+                      "duration": 320
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:24.581Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de8715fce32b64df5346-07d83e14f20fd80bc3d6",
+          "file": "case1/tc-04-wrong-password.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-05-password-length.spec.ts",
+      "file": "case1/tc-05-password-length.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-5 Password length: sign up vs. login",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11080,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.03294323073570449')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.03294323073570449') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.03294323073570449')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.03294323073570449')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.03294323073570449') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.03294323073570449')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4",
+                    "location": {
+                      "file": "C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts",
+                      "column": 50,
+                      "line": 30
+                    },
+                    "snippet": " \u001b[90m 28 |\u001b[39m      \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(username))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts",
+                        "column": 50,
+                        "line": 30
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.03294323073570449')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.03294323073570449') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.03294323073570449')\u001b[22m\n\n\n  28 |      await page.getByRole('button', { name: 'Login' }).click();\n  29 |\n> 30 |      await expect.soft(page.getByText(username)).toBeVisible();\n     |                                                  ^\n  31 |      await expect.soft(page.getByRole('link', { name: 'New Article' })).toBeVisible();\n  32 |\n  33 |   });\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts",
+                        "column": 73,
+                        "line": 31
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'New Article' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('link', { name: 'New Article' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'New Article' })\u001b[22m\n\n\n  29 |\n  30 |      await expect.soft(page.getByText(username)).toBeVisible();\n> 31 |      await expect.soft(page.getByRole('link', { name: 'New Article' })).toBeVisible();\n     |                                                                         ^\n  32 |\n  33 |   });\n  34 |   });\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:31:73\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 the account is created and the user is logged in",
+                      "duration": 330
+                    },
+                    {
+                      "title": "CP2 Login with the same password succeeds",
+                      "duration": 10226,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.03294323073570449')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.03294323073570449') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.03294323073570449')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.03294323073570449')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.03294323073570449') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.03294323073570449')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts",
+                          "column": 50,
+                          "line": 30
+                        },
+                        "snippet": " \u001b[90m 28 |\u001b[39m      \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(username))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:25.217Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-05-password-length-TC-5-Password-length-sign-up-vs-login-case1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-05-password-length-TC-5-Password-length-sign-up-vs-login-case1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-05-password-length-TC-5-Password-length-sign-up-vs-login-case1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts",
+                    "column": 50,
+                    "line": 30
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f8013825e3152d887fef-e454207eb67cf8246f8b",
+          "file": "case1/tc-05-password-length.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-06-article-lifecycle.spec.ts",
+      "file": "case1/tc-06-article-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-6 Article Lifecycle",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11348,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:27:71\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:14:4",
+                    "location": {
+                      "file": "C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts",
+                      "column": 71,
+                      "line": 27
+                    },
+                    "snippet": " \u001b[90m 25 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Lifecycle article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Article body text'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'list'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'qa'\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'list'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'thesis'\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'TestFransys'\u001b[39m })\u001b[33m.\u001b[39mnth(\u001b[35m1\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts",
+                        "column": 71,
+                        "line": 27
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n\n  25 |    await expect.soft(page.getByRole('heading', { name: 'Lifecycle article' })).toBeVisible();\n  26 |    await expect.soft(page.getByText('Article body text')).toBeVisible();\n> 27 |    await expect.soft(page.getByRole('list').filter({ hasText: 'qa'})).toBeVisible();\n     |                                                                       ^\n  28 |    await expect.soft(page.getByRole('list').filter({ hasText: 'thesis'})).toBeVisible();\n  29 |    await expect.soft(page.getByRole('link', { name: 'TestFransys' }).nth(1)).toBeVisible();\n  30 |\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:27:71\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:14:4"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts",
+                        "column": 70,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n\n  39 |   await expect.soft(page.getByRole('heading', { name: articleEdit })).toBeVisible();\n  40 |   await expect.soft(page.getByText('Article body text')).toBeVisible();\n> 41 |   await expect.soft(page.getByRole('list').filter({ hasText: 'qa'})).toBeVisible();\n     |                                                                      ^\n  42 |   await expect.soft(page.getByRole('list').filter({ hasText: 'thesis'})).toBeVisible();\n  43 |   await expect.soft(page.getByRole('link', { name: 'TestFransys' }).nth(1)).toBeVisible();\n  44 |   \n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:41:70\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:33:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 The article page opens at /article/ followed by the title. title, body, tags \"qa\" and \"thesis\" and author TestFransys are shown",
+                      "duration": 5401,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:27:71\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:14:4",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts",
+                          "column": 71,
+                          "line": 27
+                        },
+                        "snippet": " \u001b[90m 25 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Lifecycle article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Article body text'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'list'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'qa'\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'list'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'thesis'\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'TestFransys'\u001b[39m })\u001b[33m.\u001b[39mnth(\u001b[35m1\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "CP2 The new title is shown; the URL changed to /article/ followed by the new title",
+                      "duration": 5188,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:41:70\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:33:3",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts",
+                          "column": 70,
+                          "line": 41
+                        },
+                        "snippet": " \u001b[90m 39 |\u001b[39m   \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m articleEdit }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Article body text'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m   \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'list'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'qa'\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m   \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'list'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'thesis'\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m   \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'TestFransys'\u001b[39m })\u001b[33m.\u001b[39mnth(\u001b[35m1\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m   "
+                      }
+                    },
+                    {
+                      "title": "CP3 Deleting article",
+                      "duration": 53
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:37.005Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-06-article-lifecycle-TC-6-Article-Lifecycle-case1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-06-article-lifecycle-TC-6-Article-Lifecycle-case1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-06-article-lifecycle-TC-6-Article-Lifecycle-case1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts",
+                    "column": 71,
+                    "line": 27
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fafc2c086c2c9d5ea4cb-9f9f3132b03e57204fd0",
+          "file": "case1/tc-06-article-lifecycle.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-07-empty-tile-publish.spec.ts",
+      "file": "case1/tc-07-empty-tile-publish.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-7 Publish with an empty title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 815,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1: the browser marks the \"Article Title\" field as invalid and does not send the form",
+                      "duration": 251
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:49.073Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "159fa7fc648eac8d8ef1-c715024c388bd017570c",
+          "file": "case1/tc-07-empty-tile-publish.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-08-article-length.spec.ts",
+      "file": "case1/tc-08-article-length.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-8 Title length 255 / 256 characters",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6070,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:31:60\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:24:3",
+                    "location": {
+                      "file": "C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts",
+                      "column": 60,
+                      "line": 31
+                    },
+                    "snippet": " \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Publish Article'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Title is too long'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts",
+                        "column": 60,
+                        "line": 31
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n\n\n  29 |     await page.getByRole('button', { name: 'Publish Article' }).click();\n  30 |\n> 31 |     await expect.soft(page.getByText('Title is too long')).toBeVisible();\n     |                                                            ^\n  32 |   });\n  33 | });\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:31:60\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:24:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 the article is published and the full 255-character title is shown",
+                      "duration": 307
+                    },
+                    {
+                      "title": "CP2an error message is shown that refers to the title or its length and contains no database details",
+                      "duration": 5155,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:31:60\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:24:3",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts",
+                          "column": 60,
+                          "line": 31
+                        },
+                        "snippet": " \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Publish Article'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Title is too long'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:50.006Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-08-article-length-TC-8-Title-length-255-256-characters-case1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-08-article-length-TC-8-Title-length-255-256-characters-case1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-08-article-length-TC-8-Title-length-255-256-characters-case1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts",
+                    "column": 60,
+                    "line": 31
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7ff28da6ee096d496e11-8f7348365d446a974945",
+          "file": "case1/tc-08-article-length.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-09-favourite-flow.spec.ts",
+      "file": "case1/tc-09-favourite-flow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-9 Favorite flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1542,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 the heart button becomes active and the counter goes up by 1",
+                      "duration": 281
+                    },
+                    {
+                      "title": "CP2 JohnQA article\" is listed in Favorited Articles",
+                      "duration": 210
+                    },
+                    {
+                      "title": "CP3 the counter goes down by 1 and the article is no longer in Favorited Articles",
+                      "duration": 310
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:56.696Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "817fbb0137cd8014e9c9-8ae0e00cb073c4f8b035",
+          "file": "case1/tc-09-favourite-flow.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-10-follow-flow.spec.ts",
+      "file": "case1/tc-10-follow-flow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-10 Follow flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1095,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 the button changes to \"Unfollow JohnQA\" and the follower counter goes up by 1",
+                      "duration": 286
+                    },
+                    {
+                      "title": "CP2 \"JohnQA article\" is listed in Your Feed",
+                      "duration": 88
+                    },
+                    {
+                      "title": "CP3 he button changes back to \"Follow JohnQA\"; JohnQA's articles are no longer in Your Feed",
+                      "duration": 195
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:58.353Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3f78317990d9a926fd1b-4b5fdad5025ecc86f706",
+          "file": "case1/tc-10-follow-flow.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-11-logout-favourite-follow.spec.ts",
+      "file": "case1/tc-11-logout-favourite-follow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-11 Logout Follow flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 542,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 alert \"You need to login first\" appears for favourite attempt",
+                      "duration": 113
+                    },
+                    {
+                      "title": "CP2 alert \"You need to login first\" appears for follow attempt",
+                      "duration": 114
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:50:59.462Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "40e3ed40ba7cd1b4937e-5d8cdfa84ab2a9627112",
+          "file": "case1/tc-11-logout-favourite-follow.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-12-filter-feed.spec.ts",
+      "file": "case1/tc-12-filter-feed.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-12 Filter the feed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 432,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 A third feed tab \"testing\" appears and is active",
+                      "duration": 117
+                    },
+                    {
+                      "title": "CP2 A third feed tab \"testing\" appears and is active",
+                      "duration": 1
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:51:00.018Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9c08b1adc186706b95e0-1e7ef2d624d50c671a3b",
+          "file": "case1/tc-12-filter-feed.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-13-comment-flow.spec.ts",
+      "file": "case1/tc-13-comment-flow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-13 Comment flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 921,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 The comment is shown with its text and author TestFransys",
+                      "duration": 195
+                    },
+                    {
+                      "title": "CP2 The comment is deleted",
+                      "duration": 73
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:51:00.463Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c22a8a6411c7901cdc17-1d41c8fe200a4e64b9b1",
+          "file": "case1/tc-13-comment-flow.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-14-update-bio.spec.ts",
+      "file": "case1/tc-14-update-bio.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-14 Update picture,name,bio",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11368,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.9392250947492928')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.9392250947492928') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.9392250947492928')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.9392250947492928')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.9392250947492928') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.9392250947492928')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4",
+                    "location": {
+                      "file": "C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts",
+                      "column": 57,
+                      "line": 43
+                    },
+                    "snippet": " \u001b[90m 41 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m`TestNew_${n}`\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts",
+                        "column": 57,
+                        "line": 43
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.9392250947492928')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.9392250947492928') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.9392250947492928')\u001b[22m\n\n\n  41 |       await page.getByRole('button', { name: 'Login' }).click();\n  42 |\n> 43 |       await expect.soft(page.getByText(`TestNew_${n}`)).toBeVisible();\n     |                                                         ^\n  44 |       await expect.soft(page.getByRole('link', { name: 'New Article' })).toBeVisible();\n  45 |\n  46 |     });\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts",
+                        "column": 74,
+                        "line": 44
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'New Article' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('link', { name: 'New Article' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'New Article' })\u001b[22m\n\n\n  42 |\n  43 |       await expect.soft(page.getByText(`TestNew_${n}`)).toBeVisible();\n> 44 |       await expect.soft(page.getByRole('link', { name: 'New Article' })).toBeVisible();\n     |                                                                          ^\n  45 |\n  46 |     });\n  47 |\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:44:74\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 the navigation shows TestNew_<n>, and its pictures address is the test picture URL",
+                      "duration": 381
+                    },
+                    {
+                      "title": "CP2 the profile page /profile/TestNew_<n> shows the bio \"QA rules\" and a picture",
+                      "duration": 100
+                    },
+                    {
+                      "title": "CP3 login with the unchanged password succeeds",
+                      "duration": 10254,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.9392250947492928')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.9392250947492928') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.9392250947492928')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.9392250947492928')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.9392250947492928') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.9392250947492928')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts",
+                          "column": 57,
+                          "line": 43
+                        },
+                        "snippet": " \u001b[90m 41 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m`TestNew_${n}`\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:51:01.399Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-14-update-bio-TC-14-Update-picture-name-bio-case1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-14-update-bio-TC-14-Update-picture-name-bio-case1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-14-update-bio-TC-14-Update-picture-name-bio-case1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts",
+                    "column": 57,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "16a2ebdd22a91a373fea-2ceb94b1a660939fbd6e",
+          "file": "case1/tc-14-update-bio.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-15-change-email-pas.spec.ts",
+      "file": "case1/tc-15-change-email-pas.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-15 Change email and password → log in with the new ones",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1541,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 login succeeds; the navigation shows Test_<n>",
+                      "duration": 641
+                    },
+                    {
+                      "title": "CP2 login fails with \"Email not found sign in first",
+                      "duration": 271
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:51:13.408Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c7caeb32b29e40e69230-f1cbb5eb2b0b155fadd5",
+          "file": "case1/tc-15-change-email-pas.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case1\\tc-16-existing-name.spec.ts",
+      "file": "case1/tc-16-existing-name.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-16 Sign up with existing name",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case1",
+              "projectName": "case1",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5634,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:15:79\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:7:1",
+                    "location": {
+                      "file": "C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts",
+                      "column": 79,
+                      "line": 15
+                    },
+                    "snippet": " \u001b[90m 13 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m {name\u001b[33m:\u001b[39m \u001b[32m'Sign up'\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Username is already used pick another'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m    \n \u001b[90m 17 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts",
+                        "column": 79,
+                        "line": 15
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n\n\n  13 |    await page.getByRole('button', {name: 'Sign up'}).click();\n  14 |\n> 15 |    await expect.soft(page.getByText('Username is already used pick another')).toBeVisible();\n     |                                                                               ^\n  16 |    \n  17 |   });\n  18 | });\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:15:79\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:7:1"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "CP1 an error message that mentions the name is already used",
+                      "duration": 5250,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:15:79\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:7:1",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts",
+                          "column": 79,
+                          "line": 15
+                        },
+                        "snippet": " \u001b[90m 13 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m {name\u001b[33m:\u001b[39m \u001b[32m'Sign up'\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Username is already used pick another'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m    \n \u001b[90m 17 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-08T19:51:15.065Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-16-existing-name-TC-16-Sign-up-with-existing-name-case1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-16-existing-name-TC-16-Sign-up-with-existing-name-case1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-16-existing-name-TC-16-Sign-up-with-existing-name-case1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts",
+                    "column": 79,
+                    "line": 15
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d7381d363b8fbe8d61d1-d3a8b26a299a5933f70a",
+          "file": "case1/tc-16-existing-name.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T19:50:20.652Z",
+    "duration": 60200.559,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}
