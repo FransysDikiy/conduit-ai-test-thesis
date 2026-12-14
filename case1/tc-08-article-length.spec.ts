@@ -15,7 +15,7 @@ test('TC-8 Title length 255 / 256 characters', async ({ page }) => {
     await page.getByRole('textbox', { name: 'Article Title' }).fill(titleA);
     await page.getByRole('textbox', { name: 'What\'s this article about?' }).fill('Short description');
     await page.getByRole('textbox', { name: 'Write your article' }).fill('Article body text');
-    await page.getByRole('button', { name: 'Publish Article' }).click();
+    await page.getByRole('button', { name: 'Publish' }).click();
 
     await expect.soft(page).toHaveURL(/http:\/\/localhost:3000\/#\/article\//);
     await expect.soft(page.getByRole('heading', { name: titleA })).toBeVisible();
@@ -26,7 +26,7 @@ test('TC-8 Title length 255 / 256 characters', async ({ page }) => {
     await page.getByRole('textbox', { name: 'Article Title' }).fill(titleB);
     await page.getByRole('textbox', { name: 'What\'s this article about?' }).fill('Short description');
     await page.getByRole('textbox', { name: 'Write your article' }).fill('Article body text');
-    await page.getByRole('button', { name: 'Publish Article' }).click();
+    await page.getByRole('button', { name: 'Publish' }).click();
 
     await expect.soft(page.getByText('Title is too long')).toBeVisible();
   });
