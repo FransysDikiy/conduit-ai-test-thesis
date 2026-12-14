@@ -12,7 +12,7 @@ await page.getByRole('button', { name: 'Global Feed' }).click();
 await test.step('CP1 The comment is shown with its text and author TestFransys', async () => {
     await page.getByRole('link', { name: 'JohnQA article' }).click();
     await page.getByRole('textbox', { name: 'Write a comment...' }).fill('123');
-    await page.getByRole('button', { name: 'Post Comment' }).click();
+    await page.getByRole('button', { name: 'Add comment' }).click();
 
     await expect.soft(page.getByText('123', { exact: true })).toBeVisible();
 });
