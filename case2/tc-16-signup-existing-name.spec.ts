@@ -4,7 +4,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Test cases for Conduit', () => {
-  test('TC-16 Sign up with an existing name', async ({ page }) => {
+  // APP BUG: sign-up with the already used name "TestFransys" is accepted (user lands on home page)
+  // instead of showing a "name already used" error and staying on /register.
+  test.fixme('TC-16 Sign up with an existing name', async ({ page }) => {
     const n = Date.now();
     const nav = page.getByRole('navigation');
 

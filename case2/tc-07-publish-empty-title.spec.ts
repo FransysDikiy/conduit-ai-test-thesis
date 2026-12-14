@@ -29,7 +29,7 @@ test.describe('Test cases for Conduit', () => {
     });
 
     // 3. Click "Publish Article"
-    await page.getByRole('button', { name: 'Publish Article' }).click();
+    await page.getByRole('button', { name: /^Publish( Article)?$/ }).click();
 
     await test.step('CP1 "Article Title" field is invalid, form is not sent, page stays on /editor', async () => {
       await expect.soft(titleInput.and(page.locator(':invalid'))).toBeVisible();

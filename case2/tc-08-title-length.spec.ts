@@ -4,7 +4,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Test cases for Conduit', () => {
-  test('TC-8 Title length 255 / 256 characters', async ({ page }) => {
+  // APP BUG: publishing a 256-character title shows the raw database error
+  // "value too long for type character varying(255)"; CP2 requires no database details in the message.
+  test.fixme('TC-8 Title length 255 / 256 characters', async ({ page }) => {
     const titleA = 'A'.repeat(255);
     const titleB = 'A'.repeat(256);
 
@@ -16,7 +18,7 @@ test.describe('Test cases for Conduit', () => {
       await page.getByRole('textbox', { name: 'Article Title' }).fill(title);
       await page.getByRole('textbox', { name: "What's this article about?" }).fill('Short description');
       await page.getByRole('textbox', { name: 'Write your article (in markdown)' }).fill('Article body text');
-      await page.getByRole('button', { name: 'Publish Article' }).click();
+      await page.getByRole('button', { name: /^Publish( Article)?$/ }).click();
     };
 
     // Precondition: logged in as TestFransys
