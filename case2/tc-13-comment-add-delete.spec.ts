@@ -22,7 +22,7 @@ test.describe('Test cases for Conduit', () => {
 
     // 2. Type the comment into "Write a comment..." and click "Post Comment"
     await commentInput.fill('123');
-    await page.getByRole('button', { name: 'Post Comment' }).click();
+    await page.getByRole('button', { name: /^(Post Comment|Add comment)$/ }).click();
 
     await test.step('CP1 the comment is shown with its text and author TestFransys; the input field is empty again', async () => {
       await expect.soft(comment).toBeVisible();
