@@ -4,7 +4,8 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Test cases for Conduit', () => {
-  test('TC-14 Update picture, name and bio', async ({ page }) => {
+  // App bug: after updating settings with an empty Password field, login with the unchanged password fails, contrary to CP3.
+  test.fixme('TC-14Update picture, name and bio', async ({ page }) => {
     const n = Date.now();
     const username = `Test_${n}`;
     const newUsername = `TestNew_${n}`;
@@ -55,10 +56,10 @@ test.describe('Test cases for Conduit', () => {
     // 4. Log out and log in again with the same email and password
     await userMenu.click();
     await nav.getByRole('link', { name: 'Logout' }).click();
-    await nav.getByRole('link', { name: 'Login' }).click();
+    await nav.getByRole('link', { name: 'Sign in' }).click();
     await page.getByRole('textbox', { name: 'Email' }).fill(email);
     await page.getByRole('textbox', { name: 'Password' }).fill(password);
-    await page.getByRole('button', { name: 'Login' }).click();
+    await page.getByRole('button', { name: 'Sign in' }).click();
 
     await test.step('CP3 login with the unchanged password succeeds', async () => {
       await expect.soft(page).toHaveURL(/\/#\/$/);

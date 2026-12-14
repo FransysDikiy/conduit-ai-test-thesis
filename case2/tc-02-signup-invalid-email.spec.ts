@@ -29,7 +29,7 @@ test.describe('Test cases for Conduit', () => {
     await test.step('CP1 Email field is invalid, form is not sent, page stays on /register, navigation shows "Login"', async () => {
       await expect.soft(emailInput.and(page.locator(':invalid'))).toBeVisible();
       await expect.soft(page).toHaveURL(/\/#\/register$/);
-      await expect.soft(nav.getByRole('link', { name: 'Login' })).toBeVisible();
+      await expect.soft(nav.getByRole('link', { name: 'Sign in' })).toBeVisible();
       expect.soft(sentForms).toEqual([]);
     });
   });

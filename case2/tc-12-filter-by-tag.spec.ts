@@ -13,10 +13,10 @@ test.describe('Test cases for Conduit', () => {
     // The test case does not state a login state. A "third feed tab" needs "Your Feed" and
     // "Global Feed" to be there already, so the test runs logged in as TestFransys.
     await page.goto('/');
-    await nav.getByRole('link', { name: 'Login' }).click();
+    await nav.getByRole('link', { name: 'Sign in' }).click();
     await page.getByRole('textbox', { name: 'Email' }).fill('test123@gmail.com');
     await page.getByRole('textbox', { name: 'Password' }).fill('Test12345');
-    await page.getByRole('button', { name: 'Login' }).click();
+    await page.getByRole('button', { name: 'Sign in' }).click();
     await expect(nav.getByText('TestFransys')).toBeVisible();
 
     // 1. Click "Home"

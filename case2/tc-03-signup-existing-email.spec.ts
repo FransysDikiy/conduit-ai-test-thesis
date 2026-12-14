@@ -21,7 +21,7 @@ test.describe('Test cases for Conduit', () => {
     await test.step('CP1 error "Email already exists.. try logging in" is shown on the sign-up page; user is not logged in', async () => {
       await expect.soft(page.getByText('Email already exists.. try logging in')).toBeVisible();
       await expect.soft(page).toHaveURL(/\/#\/register$/);
-      await expect.soft(nav.getByRole('link', { name: 'Login' })).toBeVisible();
+      await expect.soft(nav.getByRole('link', { name: 'Sign in' })).toBeVisible();
       await expect.soft(nav.getByRole('link', { name: 'Sign up' })).toBeVisible();
       await expect.soft(nav.getByRole('link', { name: 'New Article' })).toBeHidden();
     });

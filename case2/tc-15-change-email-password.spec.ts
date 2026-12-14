@@ -23,10 +23,10 @@ test.describe('Test cases for Conduit', () => {
     };
 
     const login = async (loginEmail: string, loginPassword: string) => {
-      await nav.getByRole('link', { name: 'Login' }).click();
+      await nav.getByRole('link', { name: 'Sign in' }).click();
       await emailInput.fill(loginEmail);
       await passwordInput.fill(loginPassword);
-      await page.getByRole('button', { name: 'Login' }).click();
+      await page.getByRole('button', { name: 'Sign in' }).click();
     };
 
     // Precondition: logged in as a fresh account created for this test
@@ -69,7 +69,7 @@ test.describe('Test cases for Conduit', () => {
     await test.step('CP2 login fails with "Email not found sign in first"', async () => {
       await expect.soft(page.getByText('Email not found sign in first')).toBeVisible();
       await expect.soft(page).toHaveURL(/\/#\/login$/);
-      await expect.soft(nav.getByRole('link', { name: 'Login' })).toBeVisible();
+      await expect.soft(nav.getByRole('link', { name: 'Sign in' })).toBeVisible();
     });
   });
 });

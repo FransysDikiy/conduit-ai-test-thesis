@@ -1,0 +1,1184 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\thesis\\tests\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=case2",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\thesis\\tests\\playwright.config.ts",
+    "rootDir": "C:/thesis/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": "C:\\thesis\\tests\\setup\\global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/thesis/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "case1",
+        "name": "case1",
+        "testDir": "C:/thesis/tests/case1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/thesis/tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "case2",
+        "name": "case2",
+        "testDir": "C:/thesis/tests/case2",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\thesis\\tests\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "case2",
+        "testDir": "C:\\thesis\\tests\\case2",
+        "snapshotDir": "C:\\thesis\\tests\\case2",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "case2"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "case2\\seed.spec.ts",
+      "file": "case2/seed.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "seed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "case2",
+              "projectName": "case2",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3190,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T10:09:11.634Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "11ceb7af692008938f3b-9aa65f799d0c4e72d6c0",
+          "file": "case2/seed.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-01-account-lifecycle.spec.ts",
+      "file": "case2/tc-01-account-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-01-account-lifecycle.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-1 Account lifecycle: sign up → logout → login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 959,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 home page opens; navigation shows \"New Article\" and the username",
+                          "duration": 117
+                        },
+                        {
+                          "title": "CP2 navigation shows \"Login\" and \"Sign up\"; \"New Article\" is not shown",
+                          "duration": 31
+                        },
+                        {
+                          "title": "CP3 home page opens; navigation shows the username again",
+                          "duration": 95
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:15.477Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9aafbd263c494b8ad0d8-5db59d79c22ad972bf45",
+              "file": "case2/tc-01-account-lifecycle.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-02-signup-invalid-email.spec.ts",
+      "file": "case2/tc-02-signup-invalid-email.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-02-signup-invalid-email.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-2 Sign up with invalid email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 588,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 Email field is invalid, form is not sent, page stays on /register, navigation shows \"Login\"",
+                          "duration": 27
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:16.454Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "08781fffb54cc91fda9f-0da749d545c75e9e67fa",
+              "file": "case2/tc-02-signup-invalid-email.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-03-signup-existing-email.spec.ts",
+      "file": "case2/tc-03-signup-existing-email.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-03-signup-existing-email.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-3 Sign up with an existing email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 578,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 error \"Email already exists.. try logging in\" is shown on the sign-up page; user is not logged in",
+                          "duration": 50
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:17.059Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a2b4eacc7a2457ba7c88-2197050131af7b5b6fe6",
+              "file": "case2/tc-03-signup-existing-email.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-04-login-wrong-password.spec.ts",
+      "file": "case2/tc-04-login-wrong-password.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-04-login-wrong-password.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-4 Login with wrong password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 615,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 error \"Wrong email/password combination\" is shown; page stays on /login; navigation shows \"Login\"",
+                          "duration": 104
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:17.654Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c53133d3bc4329015df5-38a7303185b305906e0a",
+              "file": "case2/tc-04-login-wrong-password.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-05-password-length.spec.ts",
+      "file": "case2/tc-05-password-length.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-05-password-length.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-5Password length: sign up vs. login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case2\\tc-05-password-length.spec.ts",
+                        "line": 8,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:09:18.281Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\thesis\\tests\\case2\\tc-05-password-length.spec.ts",
+                            "line": 8,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f8013825e3152d887fef-cdc104550aeb54be6eb1",
+              "file": "case2/tc-05-password-length.spec.ts",
+              "line": 8,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-06-article-lifecycle.spec.ts",
+      "file": "case2/tc-06-article-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-06-article-lifecycle.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-6Article lifecycle: create → edit → delete",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case2\\tc-06-article-lifecycle.spec.ts",
+                        "line": 8,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:09:18.288Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\thesis\\tests\\case2\\tc-06-article-lifecycle.spec.ts",
+                            "line": 8,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fafc2c086c2c9d5ea4cb-148a9257114722e2383b",
+              "file": "case2/tc-06-article-lifecycle.spec.ts",
+              "line": 8,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-07-publish-empty-title.spec.ts",
+      "file": "case2/tc-07-publish-empty-title.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-07-publish-empty-title.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-7 Publish with an empty title",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 773,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 \"Article Title\" field is invalid, form is not sent, page stays on /editor",
+                          "duration": 15
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:18.300Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be3a3a2c23aa059c8545-61e00856b8ae2ca887c8",
+              "file": "case2/tc-07-publish-empty-title.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-08-title-length.spec.ts",
+      "file": "case2/tc-08-title-length.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-08-title-length.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-8Title length 255 / 256 characters",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case2\\tc-08-title-length.spec.ts",
+                        "line": 8,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:09:19.085Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\thesis\\tests\\case2\\tc-08-title-length.spec.ts",
+                            "line": 8,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "27c4086859cc0b470645-a1e9c44ed8e7e117ba04",
+              "file": "case2/tc-08-title-length.spec.ts",
+              "line": 8,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-09-favorite-unfavorite.spec.ts",
+      "file": "case2/tc-09-favorite-unfavorite.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-09-favorite-unfavorite.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-9 Favorite → Favorited Articles → unfavorite",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6475,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 the heart button becomes active and the counter goes up by 1",
+                          "duration": 41
+                        },
+                        {
+                          "title": "CP2 \"JohnQA article\" is listed in Favorited Articles",
+                          "duration": 40
+                        },
+                        {
+                          "title": "CP3 the counter goes down by 1 and the article is no longer in Favorited Articles",
+                          "duration": 463
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:19.095Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ec8a98e7b946fdaa1cee-20f445b97b3adea366a5",
+              "file": "case2/tc-09-favorite-unfavorite.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-10-follow-unfollow.spec.ts",
+      "file": "case2/tc-10-follow-unfollow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-10-follow-unfollow.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-10 Follow → Your Feed → unfollow",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1363,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 the button changes to \"Unfollow JohnQA\" and the follower counter goes up by 1",
+                          "duration": 46
+                        },
+                        {
+                          "title": "CP2 \"JohnQA article\" is listed in Your Feed",
+                          "duration": 7
+                        },
+                        {
+                          "title": "CP3 the button changes back to \"Follow JohnQA\"; JohnQA's articles are no longer in Your Feed",
+                          "duration": 390
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:25.588Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5a74fdf9553cd61693d0-34ecc8cb30835a815ae8",
+              "file": "case2/tc-10-follow-unfollow.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-11-logged-out-favorite-follow.spec.ts",
+      "file": "case2/tc-11-logged-out-favorite-follow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-11-logged-out-favorite-follow.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-11 Logged-out user tries to favorite or follow",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 603,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 alert \"You need to login first\" appears; favorites counter is unchanged",
+                          "duration": 8
+                        },
+                        {
+                          "title": "CP2 the same alert appears; follower counter is unchanged",
+                          "duration": 7
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:26.968Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7d52ca3f59b04cfa0437-8905fbbf553ce964b41a",
+              "file": "case2/tc-11-logged-out-favorite-follow.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-12-filter-by-tag.spec.ts",
+      "file": "case2/tc-12-filter-by-tag.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-12-filter-by-tag.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-12 Filter the feed by a popular tag",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 714,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 a third feed tab \"testing\" appears and is active",
+                          "duration": 22
+                        },
+                        {
+                          "title": "CP2 every listed article has the tag \"testing\"; \"JohnQA article\" is listed; articles without \"testing\" are not",
+                          "duration": 18
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:27.588Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "62c490fe3f42015c1b49-db1bfb9241500629fdf1",
+              "file": "case2/tc-12-filter-by-tag.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-13-comment-add-delete.spec.ts",
+      "file": "case2/tc-13-comment-add-delete.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-13-comment-add-delete.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-13 Add a comment → delete it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 903,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 the comment is shown with its text and author TestFransys; the input field is empty again",
+                          "duration": 54
+                        },
+                        {
+                          "title": "CP2 the comment is no longer shown",
+                          "duration": 33
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:28.319Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b44292aeeebbf011639d-029311b1d84239451a25",
+              "file": "case2/tc-13-comment-add-delete.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-14-update-profile.spec.ts",
+      "file": "case2/tc-14-update-profile.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-14-update-profile.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-14Update picture, name and bio",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case2\\tc-14-update-profile.spec.ts",
+                        "line": 8,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:09:29.233Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\thesis\\tests\\case2\\tc-14-update-profile.spec.ts",
+                            "line": 8,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "88b7409b99ab07d08260-4fd21ee4fc47fae8f72d",
+              "file": "case2/tc-14-update-profile.spec.ts",
+              "line": 8,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-15-change-email-password.spec.ts",
+      "file": "case2/tc-15-change-email-password.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-15-change-email-password.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-15 Change email and password → log in with the new ones",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1360,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "CP1 login succeeds; the navigation shows the username",
+                          "duration": 98
+                        },
+                        {
+                          "title": "CP2 login fails with \"Email not found sign in first\"",
+                          "duration": 65
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:29.242Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7d654894df81f2f50a70-1bdfad8aec827800f8e8",
+              "file": "case2/tc-15-change-email-password.spec.ts",
+              "line": 7,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "case2\\tc-16-signup-existing-name.spec.ts",
+      "file": "case2/tc-16-signup-existing-name.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test cases for Conduit",
+          "file": "case2/tc-16-signup-existing-name.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-16Sign up with an existing name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case2\\tc-16-signup-existing-name.spec.ts",
+                        "line": 8,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "case2",
+                  "projectName": "case2",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:09:30.614Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\thesis\\tests\\case2\\tc-16-signup-existing-name.spec.ts",
+                            "line": 8,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4ab8959bc2b5bd1f6d83-79b3462b98108138f505",
+              "file": "case2/tc-16-signup-existing-name.spec.ts",
+              "line": 8,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T10:09:09.553Z",
+    "duration": 21197.031,
+    "expected": 12,
+    "skipped": 5,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

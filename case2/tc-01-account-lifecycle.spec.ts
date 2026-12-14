@@ -12,7 +12,7 @@ test.describe('Test cases for Conduit', () => {
 
     const nav = page.getByRole('navigation');
     const newArticleLink = nav.getByRole('link', { name: 'New Article' });
-    const loginLink = nav.getByRole('link', { name: 'Login' });
+    const loginLink = nav.getByRole('link', { name: 'Sign in' });
     const signUpLink = nav.getByRole('link', { name: 'Sign up' });
 
     await page.goto('/');
@@ -46,7 +46,7 @@ test.describe('Test cases for Conduit', () => {
     await loginLink.click();
     await page.getByRole('textbox', { name: 'Email' }).fill(email);
     await page.getByRole('textbox', { name: 'Password' }).fill(password);
-    await page.getByRole('button', { name: 'Login' }).click();
+    await page.getByRole('button', { name: 'Sign in' }).click();
 
     await test.step('CP3 home page opens; navigation shows the username again', async () => {
       await expect.soft(page).toHaveURL(/\/#\/$/);

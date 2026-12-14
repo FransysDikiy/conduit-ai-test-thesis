@@ -11,10 +11,10 @@ test.describe('Test cases for Conduit', () => {
 
     // Precondition: logged in as TestFransys
     await page.goto('/');
-    await nav.getByRole('link', { name: 'Login' }).click();
+    await nav.getByRole('link', { name: 'Sign in' }).click();
     await page.getByRole('textbox', { name: 'Email' }).fill('test123@gmail.com');
     await page.getByRole('textbox', { name: 'Password' }).fill('Test12345');
-    await page.getByRole('button', { name: 'Login' }).click();
+    await page.getByRole('button', { name: 'Sign in' }).click();
 
     // 1. Open "JohnQA article"
     await page.getByRole('button', { name: 'Global Feed' }).click();
