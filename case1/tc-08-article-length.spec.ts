@@ -12,7 +12,7 @@ test('TC-8 Title length 255 / 256 characters', async ({ page }) => {
 
   await test.step('CP1 the article is published and the full 255-character title is shown', async () => {
     await page.getByRole('link', { name: 'New Article' }).click();
-    await page.getByRole('textbox', { name: 'Article Title' }).fill(titleA);
+    await page.getByRole('textbox', { name: 'Title' }).fill(titleA);
     await page.getByRole('textbox', { name: 'What\'s this article about?' }).fill('Short description');
     await page.getByRole('textbox', { name: 'Write your article' }).fill('Article body text');
     await page.getByRole('button', { name: 'Publish Article' }).click();
@@ -23,7 +23,7 @@ test('TC-8 Title length 255 / 256 characters', async ({ page }) => {
 
   await test.step('CP2an error message is shown that refers to the title or its length and contains no database details', async () => {
     await page.getByRole('link', { name: 'New Article' }).click();
-    await page.getByRole('textbox', { name: 'Article Title' }).fill(titleB);
+    await page.getByRole('textbox', { name: 'Title' }).fill(titleB);
     await page.getByRole('textbox', { name: 'What\'s this article about?' }).fill('Short description');
     await page.getByRole('textbox', { name: 'Write your article' }).fill('Article body text');
     await page.getByRole('button', { name: 'Publish Article' }).click();
