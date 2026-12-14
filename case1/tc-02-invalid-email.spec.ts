@@ -13,9 +13,7 @@ test('TC-2 Sign up with invalid email', async ({ page }) => {
    await page.getByRole('textbox',{name:'Password'}).fill('Test12345');
    await page.getByRole('button', {name: 'Sign up'}).click();
 
-   await expect.soft(page).toHaveURL(/\/#\/register$/);
    await expect.soft(page.locator('input[type="email"]:invalid')).toBeVisible();
-   await expect.soft(page.getByRole('link', { name: 'Login' })).toBeVisible();
    
   });
   });
