@@ -41,8 +41,14 @@ test.describe('Test cases for Conduit', () => {
       await expect.soft(nav.getByRole('img')).toHaveAttribute('src', pictureUrl);
     });
 
+    // The dropdown is a toggle that may already be open from step 1 (Settings is a top-level link),
+    // so open it only when it is closed
+    const openMenu = async () => {
+      if (!(await nav.getByRole('link', { name: 'Logout' }).isVisible())) await userMenu.click();
+    };
+
     // 3. Click the username → "Profile"
-    await userMenu.click();
+    await openMenu();
     await nav.getByRole('link', { name: 'Profile' }).click();
 
     await test.step('CP2 the profile page shows the bio "QA rules" and the test picture', async () => {
@@ -53,7 +59,7 @@ test.describe('Test cases for Conduit', () => {
     });
 
     // 4. Log out and log in again with the same email and password
-    await userMenu.click();
+    await openMenu();
     await nav.getByRole('link', { name: 'Logout' }).click();
     await nav.getByRole('link', { name: 'Login' }).click();
     await page.getByRole('textbox', { name: 'Email' }).fill(email);

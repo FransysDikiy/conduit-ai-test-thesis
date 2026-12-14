@@ -18,7 +18,8 @@ test.describe('Test cases for Conduit', () => {
     const passwordInput = page.getByRole('textbox', { name: 'Password' });
 
     const logout = async () => {
-      await userMenu.click();
+      // The dropdown is a toggle that may already be open; open it only when closed
+      if (!(await nav.getByRole('link', { name: 'Logout' }).isVisible())) await userMenu.click();
       await nav.getByRole('link', { name: 'Logout' }).click();
     };
 
