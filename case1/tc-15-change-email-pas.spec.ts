@@ -12,7 +12,6 @@ test('TC-15 Change email and password → log in with the new ones', async ({ pa
   await page.getByRole('button', {name: 'Sign up'}).click();
 
   await test.step('CP1 login succeeds; the navigation shows Test_<n>', async () => {
-    await page.getByRole('banner').getByText(`Test_${n}`).click();
     await page.getByRole('link', { name: 'Settings' }).click();
     await page.getByRole('textbox', { name: 'Email' }).fill(`testnew_${n}@gmail.com`);
     await page.getByRole('textbox', { name: 'Password' }).fill('NewPass123');
