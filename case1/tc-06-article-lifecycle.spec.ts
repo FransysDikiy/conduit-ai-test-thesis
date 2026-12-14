@@ -31,6 +31,7 @@ test('TC-6 Article Lifecycle', async ({ page }) => {
   });
 
   await test.step('CP2 The new title is shown; the URL changed to /article/ followed by the new title', async () => {
+  const tagsBeforeEdit = await page.getByRole('main').getByRole('listitem').allTextContents();
   await page.getByRole('link', { name: 'Edit Article' }).first().click();
   await page.getByRole('textbox', { name: 'Article Title' }).fill(articleEdit);
   await page.getByRole('button', { name: 'Update Article' }).click();
@@ -38,8 +39,7 @@ test('TC-6 Article Lifecycle', async ({ page }) => {
   await expect.soft(page).toHaveURL(/http:\/\/localhost:3000\/#\/article\/lifecycle-article.*-edited/);
   await expect.soft(page.getByRole('heading', { name: articleEdit })).toBeVisible();
   await expect.soft(page.getByText('Article body text')).toBeVisible();
-  await expect.soft(page.getByRole('list').filter({ hasText: 'qa'})).toBeVisible();
-  await expect.soft(page.getByRole('list').filter({ hasText: 'thesis'})).toBeVisible();
+  await expect.soft(page.getByRole('main').getByRole('listitem')).toHaveText(tagsBeforeEdit);
   await expect.soft(page.getByRole('link', { name: 'TestFransys' }).nth(1)).toBeVisible();
   
   });
