@@ -6,7 +6,7 @@ import { test, expect } from '@playwright/test';
 test.describe('Test cases for Conduit', () => {
   test('TC-7 Publish with an empty title', async ({ page }) => {
     const nav = page.getByRole('navigation');
-    const titleInput = page.getByRole('textbox', { name: 'Article Title' });
+    const titleInput = page.getByRole('textbox', { name: 'Title', exact: true });
 
     // Precondition: logged in as TestFransys
     await page.goto('/');

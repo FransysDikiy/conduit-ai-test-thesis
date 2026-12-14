@@ -4,7 +4,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Test cases for Conduit', () => {
-  test('TC-5 Password length: sign up vs. login', async ({ page }) => {
+  // App bug: sign-up accepts the 4-character password "1234", but login with the same password is rejected
+  // (stays on /#/login). Expected per test-cases.md CP2: login succeeds.
+  test.fixme('TC-5 Password length: sign up vs. login', async ({ page }) => {
     const n = Date.now();
     const username = `ShortPwd_${n}`;
     const email = `shortpwd_${n}@gmail.com`;

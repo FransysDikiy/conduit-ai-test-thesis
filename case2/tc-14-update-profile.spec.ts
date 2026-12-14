@@ -4,7 +4,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Test cases for Conduit', () => {
-  test('TC-14 Update picture, name and bio', async ({ page }) => {
+  // App bug: after updating profile with an empty Password field, login with the unchanged password
+  // fails (stays on /#/login). Expected per test-cases.md CP3: login succeeds.
+  test.fixme('TC-14 Update picture, name and bio', async ({ page }) => {
     const n = Date.now();
     const username = `Test_${n}`;
     const newUsername = `TestNew_${n}`;

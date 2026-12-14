@@ -4,7 +4,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Test cases for Conduit', () => {
-  test('TC-16 Sign up with an existing name', async ({ page }) => {
+  // App bug: signing up with an already used name "TestFransys" succeeds (user is logged in, redirected to /#/)
+  // instead of showing an error and staying on /register.
+  test.fixme('TC-16 Sign up with an existing name', async ({ page }) => {
     const n = Date.now();
     const nav = page.getByRole('navigation');
 

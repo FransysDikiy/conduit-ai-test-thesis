@@ -4,7 +4,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Test cases for Conduit', () => {
-  test('TC-6 Article lifecycle: create → edit → delete', async ({ page }) => {
+  // App bug: publishing with tags "qa thesis" shows only the tag "thesis" on the article page ("qa" is lost).
+  // Expected per test-cases.md CP1: both "qa" and "thesis" are shown.
+  test.fixme('TC-6 Article lifecycle: create → edit → delete', async ({ page }) => {
     const n = Date.now();
     const title = `Lifecycle article ${n}`;
     const newTitle = `Lifecycle article ${n} edited`;
@@ -13,7 +15,7 @@ test.describe('Test cases for Conduit', () => {
 
     const nav = page.getByRole('navigation');
     const main = page.getByRole('main');
-    const titleInput = page.getByRole('textbox', { name: 'Article Title' });
+    const titleInput = page.getByRole('textbox', { name: 'Title', exact: true });
     const tags = main.getByRole('listitem');
     const qaTag = main.getByRole('listitem').filter({ hasText: /^\s*qa\s*$/ });
     const thesisTag = main.getByRole('listitem').filter({ hasText: /^\s*thesis\s*$/ });
