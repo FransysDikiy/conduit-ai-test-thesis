@@ -139,7 +139,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1091,
+                  "duration": 1252,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -147,18 +147,18 @@
                   "steps": [
                     {
                       "title": "CP1 home page opens; navigation shows \"New Article\" and TestUser_<n>",
-                      "duration": 343
+                      "duration": 418
                     },
                     {
                       "title": "CP2 navigation shows \"Login\" and \"Sign up\"; \"New Article\" is not shown",
-                      "duration": 109
+                      "duration": 138
                     },
                     {
                       "title": "CP3 home page opens; navigation shows TestUser_<n> again",
-                      "duration": 271
+                      "duration": 251
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:27.650Z",
+                  "startTime": "2026-12-19T13:18:59.946Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -195,7 +195,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 612,
+                  "duration": 681,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -203,10 +203,10 @@
                   "steps": [
                     {
                       "title": "CP1 the browser marks the Email field as invalid and does not send the form",
-                      "duration": 260
+                      "duration": 289
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:28.868Z",
+                  "startTime": "2026-12-19T13:19:01.357Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -243,7 +243,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 583,
+                  "duration": 768,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -251,10 +251,10 @@
                   "steps": [
                     {
                       "title": "CP1 error \"Email already exists.. try logging in\" is shown on the sign-up page; the user is not logged in",
-                      "duration": 250
+                      "duration": 334
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:29.495Z",
+                  "startTime": "2026-12-19T13:19:02.057Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -291,7 +291,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 600,
+                  "duration": 758,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -299,10 +299,10 @@
                   "steps": [
                     {
                       "title": "CP1 the browser marks the Email field as invalid and does not send the form",
-                      "duration": 288
+                      "duration": 360
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:30.092Z",
+                  "startTime": "2026-12-19T13:19:02.844Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -339,10 +339,10 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 11228,
+                  "duration": 11586,
                   "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.5705686592230206')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.5705686592230206') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.5705686592230206')\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.5705686592230206')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.5705686592230206') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.5705686592230206')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4",
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.19525652472058463')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.19525652472058463') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.19525652472058463')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.19525652472058463')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.19525652472058463') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.19525652472058463')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4",
                     "location": {
                       "file": "C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts",
                       "column": 50,
@@ -357,7 +357,7 @@
                         "column": 50,
                         "line": 30
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.5705686592230206')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.5705686592230206') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.5705686592230206')\u001b[22m\n\n\n \u001b[90m 28 |\u001b[39m      \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(username))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m   })\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4\u001b[22m"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.19525652472058463')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.19525652472058463') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.19525652472058463')\u001b[22m\n\n\n \u001b[90m 28 |\u001b[39m      \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(username))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m      \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m   })\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4\u001b[22m"
                     },
                     {
                       "location": {
@@ -374,14 +374,14 @@
                   "steps": [
                     {
                       "title": "CP1 the account is created and the user is logged in",
-                      "duration": 372
+                      "duration": 454
                     },
                     {
                       "title": "CP2 Login with the same password succeeds",
-                      "duration": 10254,
+                      "duration": 10413,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.5705686592230206')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.5705686592230206') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.5705686592230206')\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.5705686592230206')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.5705686592230206') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.5705686592230206')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.19525652472058463')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.19525652472058463') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.19525652472058463')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ShortPwd_0.19525652472058463')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('ShortPwd_0.19525652472058463') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ShortPwd_0.19525652472058463')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:30:50\n    at C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts:22:4",
                         "location": {
                           "file": "C:\\thesis\\tests\\case1\\tc-05-password-length.spec.ts",
                           "column": 50,
@@ -391,7 +391,7 @@
                       }
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:30.709Z",
+                  "startTime": "2026-12-19T13:19:03.621Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -449,7 +449,7 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 11554,
+                  "duration": 11745,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n",
                     "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:27:71\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:14:4",
@@ -484,7 +484,7 @@
                   "steps": [
                     {
                       "title": "CP1 The article page opens at /article/ followed by the title. title, body, tags \"qa\" and \"thesis\" and author TestFransys are shown",
-                      "duration": 5461,
+                      "duration": 5442,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:27:71\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:14:4",
@@ -498,7 +498,7 @@
                     },
                     {
                       "title": "CP2 The new title is shown; the URL changed to /article/ followed by the new title",
-                      "duration": 5212,
+                      "duration": 5216,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('list').filter({ hasText: 'qa' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('list').filter({ hasText: 'qa' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('list').filter({ hasText: 'qa' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:41:70\n    at C:\\thesis\\tests\\case1\\tc-06-article-lifecycle.spec.ts:33:3",
@@ -512,10 +512,10 @@
                     },
                     {
                       "title": "CP3 Deleting article",
-                      "duration": 68
+                      "duration": 81
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:42.757Z",
+                  "startTime": "2026-12-19T13:19:16.160Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -573,7 +573,7 @@
                   "workerIndex": 2,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1026,
+                  "duration": 933,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -581,10 +581,10 @@
                   "steps": [
                     {
                       "title": "CP1: the browser marks the \"Article Title\" field as invalid and does not send the form",
-                      "duration": 311
+                      "duration": 259
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:55.216Z",
+                  "startTime": "2026-12-19T13:19:28.783Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -621,7 +621,7 @@
                   "workerIndex": 2,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 6354,
+                  "duration": 6232,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n",
                     "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:31:60\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:24:3",
@@ -648,11 +648,11 @@
                   "steps": [
                     {
                       "title": "CP1 the article is published and the full 255-character title is shown",
-                      "duration": 360
+                      "duration": 334
                     },
                     {
                       "title": "CP2an error message is shown that refers to the title or its length and contains no database details",
-                      "duration": 5179,
+                      "duration": 5161,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Title is too long')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Title is too long') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Title is too long')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:31:60\n    at C:\\thesis\\tests\\case1\\tc-08-article-length.spec.ts:24:3",
@@ -665,7 +665,7 @@
                       }
                     }
                   ],
-                  "startTime": "2026-12-19T11:51:56.392Z",
+                  "startTime": "2026-12-19T13:19:29.866Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -723,7 +723,7 @@
                   "workerIndex": 3,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1767,
+                  "duration": 1649,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -731,18 +731,18 @@
                   "steps": [
                     {
                       "title": "CP1 the heart button becomes active and the counter goes up by 1",
-                      "duration": 315
+                      "duration": 341
                     },
                     {
                       "title": "CP2 JohnQA article\" is listed in Favorited Articles",
-                      "duration": 289
+                      "duration": 247
                     },
                     {
                       "title": "CP3 the counter goes down by 1 and the article is no longer in Favorited Articles",
-                      "duration": 314
+                      "duration": 374
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:03.591Z",
+                  "startTime": "2026-12-19T13:19:36.794Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -765,7 +765,7 @@
       "specs": [
         {
           "title": "TC-10 Follow flow",
-          "ok": true,
+          "ok": false,
           "tags": [],
           "tests": [
             {
@@ -778,32 +778,103 @@
                 {
                   "workerIndex": 3,
                   "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1276,
-                  "errors": [],
+                  "status": "failed",
+                  "duration": 30173,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'JohnQA article' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('link', { name: 'JohnQA article' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'JohnQA article' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('link', { name: 'JohnQA article' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:21:74\n    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:18:1",
+                    "location": {
+                      "file": "C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts",
+                      "column": 74,
+                      "line": 21
+                    },
+                    "snippet": " \u001b[90m 19 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Home'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m   \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'JohnQA article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP3 he button changes back to \"Follow JohnQA\"; JohnQA\\'s articles are no longer in Your Feed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts",
+                        "column": 74,
+                        "line": 21
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'JohnQA article' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('link', { name: 'JohnQA article' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n\n\n \u001b[90m 19 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Home'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m   \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'JohnQA article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP3 he button changes back to \"Follow JohnQA\"; JohnQA\\'s articles are no longer in Your Feed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:21:74\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:18:1\u001b[22m"
+                    },
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts",
+                        "column": 61,
+                        "line": 25
+                      },
+                      "message": "Error: locator.click: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n\n\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP3 he button changes back to \"Follow JohnQA\"; JohnQA\\'s articles are no longer in Your Feed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'JohnQA article'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Unfollow JohnQA ( 1 )'\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m\n \u001b[90m 28 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m' Follow JohnQA ( 0 )'\u001b[39m })\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:25:61\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:24:1\u001b[22m"
+                    }
+                  ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
                   "steps": [
                     {
                       "title": "CP1 the button changes to \"Unfollow JohnQA\" and the follower counter goes up by 1",
-                      "duration": 337
+                      "duration": 317
                     },
                     {
                       "title": "CP2 \"JohnQA article\" is listed in Your Feed",
-                      "duration": 96
+                      "duration": 5077,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'JohnQA article' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('link', { name: 'JohnQA article' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'JohnQA article' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('link', { name: 'JohnQA article' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:21:74\n    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:18:1",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts",
+                          "column": 74,
+                          "line": 21
+                        },
+                        "snippet": " \u001b[90m 19 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Home'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m   \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'JohnQA article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP3 he button changes back to \"Follow JohnQA\"; JohnQA\\'s articles are no longer in Your Feed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      }
                     },
                     {
                       "title": "CP3 he button changes back to \"Follow JohnQA\"; JohnQA's articles are no longer in Your Feed",
-                      "duration": 189
+                      "duration": 24102,
+                      "error": {
+                        "message": "Error: locator.click: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n",
+                        "stack": "Error: locator.click: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'JohnQA article' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:25:61\n    at C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts:24:1",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts",
+                          "column": 61,
+                          "line": 25
+                        },
+                        "snippet": " \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP3 he button changes back to \"Follow JohnQA\"; JohnQA\\'s articles are no longer in Your Feed'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'JohnQA article'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m    \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Unfollow JohnQA ( 1 )'\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m\n \u001b[90m 28 |\u001b[39m    \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m' Follow JohnQA ( 0 )'\u001b[39m })\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m"
+                      }
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:05.533Z",
+                  "startTime": "2026-12-19T13:19:38.583Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-10-follow-flow-TC-10-Follow-flow-case1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-10-follow-flow-TC-10-Follow-flow-case1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-10-follow-flow-TC-10-Follow-flow-case1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\thesis\\tests\\case1\\tc-10-follow-flow.spec.ts",
+                    "column": 74,
+                    "line": 21
+                  }
                 }
               ],
-              "status": "expected"
+              "status": "unexpected"
             }
           ],
           "id": "3f78317990d9a926fd1b-4b5fdad5025ecc86f706",
@@ -821,7 +892,7 @@
       "specs": [
         {
           "title": "TC-11 Logout Follow flow",
-          "ok": true,
+          "ok": false,
           "tags": [],
           "tests": [
             {
@@ -832,30 +903,72 @@
               "projectName": "case1",
               "results": [
                 {
-                  "workerIndex": 3,
+                  "workerIndex": 4,
                   "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 668,
-                  "errors": [],
+                  "status": "timedOut",
+                  "duration": 30174,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\thesis\\tests\\case1\\tc-11-logout-favourite-follow.spec.ts",
+                        "column": 65,
+                        "line": 17
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Followers ( 0 )' })\u001b[22m\n\n\n \u001b[90m 15 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP2 alert \"You need to login first\" appears for follow attempt'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m'JohnQA'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 17 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Followers ( 0 )'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 18 |\u001b[39m\n \u001b[90m 19 |\u001b[39m    page\u001b[33m.\u001b[39monce(\u001b[32m'dialog'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m dialog \u001b[33m=>\u001b[39m {\n \u001b[90m 20 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(dialog\u001b[33m.\u001b[39mmessage())\u001b[33m.\u001b[39mtoBe(\u001b[32m'You need to login first'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-11-logout-favourite-follow.spec.ts:17:65\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-11-logout-favourite-follow.spec.ts:15:1\u001b[22m"
+                    }
+                  ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
                   "steps": [
                     {
                       "title": "CP1 alert \"You need to login first\" appears for favourite attempt",
-                      "duration": 149
+                      "duration": 212
                     },
                     {
                       "title": "CP2 alert \"You need to login first\" appears for follow attempt",
-                      "duration": 135
+                      "duration": 29560,
+                      "error": {
+                        "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Followers ( 0 )' })\u001b[22m\n",
+                        "stack": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Followers ( 0 )' })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-11-logout-favourite-follow.spec.ts:17:65\n    at C:\\thesis\\tests\\case1\\tc-11-logout-favourite-follow.spec.ts:15:1",
+                        "location": {
+                          "file": "C:\\thesis\\tests\\case1\\tc-11-logout-favourite-follow.spec.ts",
+                          "column": 65,
+                          "line": 17
+                        },
+                        "snippet": " \u001b[90m 15 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP2 alert \"You need to login first\" appears for follow attempt'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m'JohnQA'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 17 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Followers ( 0 )'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 18 |\u001b[39m\n \u001b[90m 19 |\u001b[39m    page\u001b[33m.\u001b[39monce(\u001b[32m'dialog'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m dialog \u001b[33m=>\u001b[39m {\n \u001b[90m 20 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(dialog\u001b[33m.\u001b[39mmessage())\u001b[33m.\u001b[39mtoBe(\u001b[32m'You need to login first'\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:06.825Z",
+                  "startTime": "2026-12-19T13:20:09.446Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-11-logout-favourite-follow-TC-11-Logout-Follow-flow-case1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-11-logout-favourite-follow-TC-11-Logout-Follow-flow-case1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\thesis\\tests\\test-results\\tc-11-logout-favourite-follow-TC-11-Logout-Follow-flow-case1\\trace.zip"
+                    }
+                  ]
                 }
               ],
-              "status": "expected"
+              "status": "unexpected"
             }
           ],
           "id": "40e3ed40ba7cd1b4937e-5d8cdfa84ab2a9627112",
@@ -884,10 +997,10 @@
               "projectName": "case1",
               "results": [
                 {
-                  "workerIndex": 3,
+                  "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 550,
+                  "duration": 639,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -895,14 +1008,14 @@
                   "steps": [
                     {
                       "title": "CP1 A third feed tab \"testing\" appears and is active",
-                      "duration": 161
+                      "duration": 181
                     },
                     {
                       "title": "CP2 A third feed tab \"testing\" appears and is active",
                       "duration": 1
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:07.510Z",
+                  "startTime": "2026-12-19T13:20:40.408Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -925,7 +1038,7 @@
       "specs": [
         {
           "title": "TC-13 Comment flow",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -936,101 +1049,30 @@
               "projectName": "case1",
               "results": [
                 {
-                  "workerIndex": 3,
+                  "workerIndex": 5,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 30194,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('123', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('123', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('123', { exact: true })\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('123', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('123', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('123', { exact: true })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:17:63\n    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:12:1",
-                    "location": {
-                      "file": "C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts",
-                      "column": 63,
-                      "line": 17
-                    },
-                    "snippet": " \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Post Comment'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 17 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'123'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 18 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP2 The comment is deleted'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts",
-                        "column": 63,
-                        "line": 17
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('123', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('123', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('123', { exact: true })\u001b[22m\n\n\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Post Comment'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 17 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'123'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 18 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP2 The comment is deleted'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:17:63\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:12:1\u001b[22m"
-                    },
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts",
-                        "column": 62,
-                        "line": 22
-                      },
-                      "message": "Error: locator.click: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('button').filter({ hasText: /^$/ })\u001b[22m\n\n\n \u001b[90m 20 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP2 The comment is deleted'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 21 |\u001b[39m     page\u001b[33m.\u001b[39monce(\u001b[32m'dialog'\u001b[39m\u001b[33m,\u001b[39m dialog \u001b[33m=>\u001b[39m dialog\u001b[33m.\u001b[39maccept())\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[35m/^$/\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'123'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:22:62\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:20:1\u001b[22m"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 1077,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
                   "steps": [
                     {
                       "title": "CP1 The comment is shown with its text and author TestFransys",
-                      "duration": 5199,
-                      "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('123', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('123', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('123', { exact: true })\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('123', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('123', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('123', { exact: true })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:17:63\n    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:12:1",
-                        "location": {
-                          "file": "C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts",
-                          "column": 63,
-                          "line": 17
-                        },
-                        "snippet": " \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Post Comment'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 17 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'123'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 18 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP2 The comment is deleted'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
-                      }
+                      "duration": 233
                     },
                     {
                       "title": "CP2 The comment is deleted",
-                      "duration": 24291,
-                      "error": {
-                        "message": "Error: locator.click: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('button').filter({ hasText: /^$/ })\u001b[22m\n",
-                        "stack": "Error: locator.click: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('button').filter({ hasText: /^$/ })\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:22:62\n    at C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts:20:1",
-                        "location": {
-                          "file": "C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts",
-                          "column": 62,
-                          "line": 22
-                        },
-                        "snippet": " \u001b[90m 20 |\u001b[39m \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'CP2 The comment is deleted'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 21 |\u001b[39m     page\u001b[33m.\u001b[39monce(\u001b[32m'dialog'\u001b[39m\u001b[33m,\u001b[39m dialog \u001b[33m=>\u001b[39m dialog\u001b[33m.\u001b[39maccept())\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[35m/^$/\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'123'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m"
-                      }
+                      "duration": 100
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:08.078Z",
+                  "startTime": "2026-12-19T13:20:41.185Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\thesis\\tests\\test-results\\tc-13-comment-flow-TC-13-Comment-flow-case1\\test-failed-1.png"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\thesis\\tests\\test-results\\tc-13-comment-flow-TC-13-Comment-flow-case1\\error-context.md"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\thesis\\tests\\test-results\\tc-13-comment-flow-TC-13-Comment-flow-case1\\trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\thesis\\tests\\case1\\tc-13-comment-flow.spec.ts",
-                    "column": 63,
-                    "line": 17
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "c22a8a6411c7901cdc17-1d41c8fe200a4e64b9b1",
@@ -1059,13 +1101,13 @@
               "projectName": "case1",
               "results": [
                 {
-                  "workerIndex": 4,
+                  "workerIndex": 5,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 11783,
+                  "duration": 11638,
                   "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.706349960933911')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.706349960933911') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.706349960933911')\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.706349960933911')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.706349960933911') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.706349960933911')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4",
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.05276349172557282')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.05276349172557282') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.05276349172557282')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.05276349172557282')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.05276349172557282') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.05276349172557282')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4",
                     "location": {
                       "file": "C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts",
                       "column": 57,
@@ -1080,7 +1122,7 @@
                         "column": 57,
                         "line": 43
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.706349960933911')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.706349960933911') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.706349960933911')\u001b[22m\n\n\n \u001b[90m 41 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m`TestNew_${n}`\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4\u001b[22m"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.05276349172557282')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.05276349172557282') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.05276349172557282')\u001b[22m\n\n\n \u001b[90m 41 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m`TestNew_${n}`\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m       \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'New Article'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\u001b[22m\n\u001b[2m    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4\u001b[22m"
                     },
                     {
                       "location": {
@@ -1097,18 +1139,18 @@
                   "steps": [
                     {
                       "title": "CP1 the navigation shows TestNew_<n>, and its pictures address is the test picture URL",
-                      "duration": 475
+                      "duration": 419
                     },
                     {
                       "title": "CP2 the profile page /profile/TestNew_<n> shows the bio \"QA rules\" and a picture",
-                      "duration": 123
+                      "duration": 147
                     },
                     {
                       "title": "CP3 login with the unchanged password succeeds",
-                      "duration": 10325,
+                      "duration": 10307,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.706349960933911')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.706349960933911') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.706349960933911')\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.706349960933911')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.706349960933911') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.706349960933911')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.05276349172557282')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.05276349172557282') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.05276349172557282')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('TestNew_0.05276349172557282')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('TestNew_0.05276349172557282') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('TestNew_0.05276349172557282')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:43:57\n    at C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts:35:4",
                         "location": {
                           "file": "C:\\thesis\\tests\\case1\\tc-14-update-bio.spec.ts",
                           "column": 57,
@@ -1118,7 +1160,7 @@
                       }
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:38.998Z",
+                  "startTime": "2026-12-19T13:20:42.282Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -1173,10 +1215,10 @@
               "projectName": "case1",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1650,
+                  "duration": 1606,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
@@ -1184,14 +1226,14 @@
                   "steps": [
                     {
                       "title": "CP1 login succeeds; the navigation shows Test_<n>",
-                      "duration": 699
+                      "duration": 681
                     },
                     {
                       "title": "CP2 login fails with \"Email not found sign in first",
-                      "duration": 266
+                      "duration": 253
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:51.717Z",
+                  "startTime": "2026-12-19T13:20:54.636Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1225,10 +1267,10 @@
               "projectName": "case1",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 5725,
+                  "duration": 5707,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n",
                     "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:15:79\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:7:1",
@@ -1255,7 +1297,7 @@
                   "steps": [
                     {
                       "title": "CP1 an error message that mentions the name is already used",
-                      "duration": 5277,
+                      "duration": 5257,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Username is already used pick another')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Username is already used pick another') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Username is already used pick another')\u001b[22m\n\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:15:79\n    at C:\\thesis\\tests\\case1\\tc-16-existing-name.spec.ts:7:1",
@@ -1268,7 +1310,7 @@
                       }
                     }
                   ],
-                  "startTime": "2026-12-19T11:52:53.514Z",
+                  "startTime": "2026-12-19T13:20:56.385Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -1307,11 +1349,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-19T11:51:25.847Z",
-    "duration": 93574.13799999999,
-    "expected": 10,
+    "startTime": "2026-12-19T13:18:57.688Z",
+    "duration": 124577.387,
+    "expected": 9,
     "skipped": 0,
-    "unexpected": 6,
+    "unexpected": 7,
     "flaky": 0
   }
 }
