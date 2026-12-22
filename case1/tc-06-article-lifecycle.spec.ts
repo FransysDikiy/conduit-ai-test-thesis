@@ -15,7 +15,7 @@ test('TC-6 Article Lifecycle', async ({ page }) => {
     // actions, then expect.soft checks
    await page.getByRole('button', { name: 'Global Feed' }).click();
    await page.getByRole('link', { name: 'New Article' }).click();
-   await page.getByRole('textbox', { name: 'Article Title' }).fill(articleName);
+   await page.getByRole('textbox', { name: 'Title' }).fill(articleName);
    await page.getByRole('textbox', { name: 'What\'s this article about?'}).fill('Short description');
    await page.getByRole('textbox', { name: 'Write your article' }).fill('Article body text');
    await page.getByRole('textbox', { name: 'Enter tags' }).fill('qa,thesis');
@@ -33,7 +33,7 @@ test('TC-6 Article Lifecycle', async ({ page }) => {
   await test.step('CP2 The new title is shown; the URL changed to /article/ followed by the new title', async () => {
   const tagsBeforeEdit = await page.getByRole('main').getByRole('listitem').allTextContents();
   await page.getByRole('link', { name: 'Edit Article' }).first().click();
-  await page.getByRole('textbox', { name: 'Article Title' }).fill(articleEdit);
+  await page.getByRole('textbox', { name: 'Title' }).fill(articleEdit);
   await page.getByRole('button', { name: 'Update Article' }).click();
 
   await expect.soft(page).toHaveURL(/http:\/\/localhost:3000\/#\/article\/lifecycle-article.*-edited/);
