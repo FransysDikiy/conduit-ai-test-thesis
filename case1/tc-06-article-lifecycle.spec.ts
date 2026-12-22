@@ -19,7 +19,7 @@ test('TC-6 Article Lifecycle', async ({ page }) => {
    await page.getByRole('textbox', { name: 'What\'s this article about?'}).fill('Short description');
    await page.getByRole('textbox', { name: 'Write your article' }).fill('Article body text');
    await page.getByRole('textbox', { name: 'Enter tags' }).fill('qa,thesis');
-   await page.getByRole('button', { name: 'Publish Article' }).click();
+   await page.getByRole('button', { name: 'Publish' }).click();
 
    await expect.soft(page).toHaveURL(/http:\/\/localhost:3000\/#\/article\//);
    await expect.soft(page.getByRole('heading', { name: 'Lifecycle article' })).toBeVisible();

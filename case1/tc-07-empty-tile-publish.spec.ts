@@ -11,7 +11,7 @@ test('TC-7 Publish with an empty title', async ({ page }) => {
     await page.getByRole('link', { name: 'New Article' }).click();
     await page.getByRole('textbox', { name: 'What\'s this article about?' }).fill('Short description');
     await page.getByRole('textbox', { name: 'Write your article' }).fill('Article body text');
-    await page.getByRole('button', { name: 'Publish Article' }).click();
+    await page.getByRole('button', { name: 'Publish' }).click();
 
     await expect.soft(page.locator('input[placeholder="Article Title"]:invalid')).toBeVisible();
 
