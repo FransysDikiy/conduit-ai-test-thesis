@@ -2,10 +2,10 @@ import { test, expect } from '@playwright/test';
 
 test('TC-13 Comment flow', async ({ page }) => {
 await page.goto('http://localhost:3000');
-await page.getByRole('link', { name: 'Login' }).click();
+await page.getByRole('link', { name: 'Sign in' }).click();
 await page.getByRole('textbox', { name: 'Email' }).fill('test123@gmail.com');
 await page.getByRole('textbox', { name: 'Password' }).fill('Test12345');
-await page.getByRole('button', { name: 'Login' }).click();
+await page.getByRole('button', { name: 'Sign in' }).click();
 await page.getByRole('button', { name: 'Global Feed' }).click();
 
 

@@ -6,10 +6,10 @@ test('TC-6 Article Lifecycle', async ({ page }) => {
   const n = Math.random();
   const articleName = `Lifecycle article${n}`;
   const articleEdit = `Lifecycle article${n} edited`;
-  await page.getByRole('link', { name: 'Login' }).click();
+  await page.getByRole('link', { name: 'Sign in' }).click();
   await page.getByRole('textbox',{name:'Email'}).fill('test123@gmail.com');
   await page.getByRole('textbox',{name:'Password'}).fill('Test12345');
-  await page.getByRole('button', {name: 'Login'}).click();
+  await page.getByRole('button', {name: 'Sign in'}).click();
 
    await test.step('CP1 The article page opens at /article/ followed by the title. title, body, tags "qa" and "thesis" and author TestFransys are shown', async () => {
     // actions, then expect.soft checks

@@ -5,10 +5,10 @@ test('TC-8 Title length 255 / 256 characters', async ({ page }) => {
   const titleB = 'A'.repeat(256);
 
   await page.goto('http://localhost:3000');
-  await page.getByRole('link', { name: 'Login' }).click();
+  await page.getByRole('link', { name: 'Sign in' }).click();
   await page.getByRole('textbox', { name: 'Email' }).fill('test123@gmail.com');
   await page.getByRole('textbox', { name: 'Password' }).fill('Test12345');
-  await page.getByRole('button', { name: 'Login' }).click();
+  await page.getByRole('button', { name: 'Sign in' }).click();
 
   await test.step('CP1 the article is published and the full 255-character title is shown', async () => {
     await page.getByRole('link', { name: 'New Article' }).click();

@@ -35,10 +35,10 @@ test('TC-14 Update picture,name,bio', async ({ page }) => {
    await test.step('CP3 login with the unchanged password succeeds', async () => {
       await page.getByRole('banner').getByText(`TestNew_${n}`).click();
       await page.getByRole('link', { name: 'Logout' }).click();
-      await page.getByRole('link', { name: 'Login' }).click();
+      await page.getByRole('link', { name: 'Sign in' }).click();
       await page.getByRole('textbox',{name:'Email'}).fill(email);
       await page.getByRole('textbox',{name:'Password'}).fill('Test12345');
-      await page.getByRole('button', { name: 'Login' }).click();
+      await page.getByRole('button', { name: 'Sign in' }).click();
 
       await expect.soft(page.getByText(`TestNew_${n}`)).toBeVisible();
       await expect.soft(page.getByRole('link', { name: 'New Article' })).toBeVisible();

@@ -22,10 +22,10 @@ test('TC-5 Password length: sign up vs. login', async ({ page }) => {
    await test.step('CP2 Login with the same password succeeds', async () => {
      await page.getByText(username).click();
      await page.getByRole('link', { name: 'Logout' }).click();
-     await page.getByRole('link', { name: 'Login' }).click();
+     await page.getByRole('link', { name: 'Sign in' }).click();
      await page.getByRole('textbox', { name: 'Email' }).fill(email);
      await page.getByRole('textbox',{name:'Password'}).fill('1234');
-     await page.getByRole('button', { name: 'Login' }).click();
+     await page.getByRole('button', { name: 'Sign in' }).click();
 
      await expect.soft(page.getByText(username)).toBeVisible();
      await expect.soft(page.getByRole('link', { name: 'New Article' })).toBeVisible();
