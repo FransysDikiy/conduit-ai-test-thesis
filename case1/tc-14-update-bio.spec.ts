@@ -12,7 +12,6 @@ test('TC-14 Update picture,name,bio', async ({ page }) => {
   await page.getByRole('button', {name: 'Sign up'}).click();
 
   await test.step('CP1 the navigation shows TestNew_<n>, and its pictures address is the test picture URL', async () => {
-    await page.getByRole('banner').getByText(username).click();
     await page.getByRole('link', { name: 'Settings' }).click();
     await page.getByRole('textbox', { name: 'URL of profile picture' }).fill('https://cataas.com/cat/cute');
     await page.getByRole('textbox', { name: 'Your Name' }).fill(`TestNew_${n}`);
